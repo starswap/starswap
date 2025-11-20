@@ -8,33 +8,33 @@
 ### About Me
 Aside from Computer Programming my favourite things to do are: 
 - Riding on trains 🚅🚃🚃🚃🚃🚃
-- Learning Languages (🇫🇷 🇳🇱 🇪🇸 🇰🇷)
-- Playing sport 🤽
+- Learning Languages (🇫🇷 🇳🇱 🇪🇸)
+- Playing sport 🤽🏑
 
 ### Activity
-Here are some things I'm up to for Summer/Autumn 2025:</p>
+Here are some things I'm up to for Winter 2025/26:</p>
 <ul>
-	<li>Finishing off Industrial Placement at Optiver 🇳🇱</li>
-	<li>Moving to Lausanne for Year Abroad 🇨🇭 </li>
-	<li>Competitive Programming Training for next season!</li>
+	<li>Studying my final year abroad in Lausanne 🇨🇭</li>
+	<li>Competing in SWERC in Lyon 🇫🇷 </li>
+	<li>Starting my master's project in Scala!</li>
 </ul>
 
 <table>
 	<tr>
 		<td width="33%" style="text-align: center;">
-			<img src="https://cdn.pixabay.com/photo/2017/08/19/16/09/canal-2659062_1280.jpg" width=100% />
-		</td>
-		<td width="33%" style="text-align: center;">
-			<img src="https://cdn.pixabay.com/photo/2017/07/02/09/21/helm-2463837_1280.jpg" width=100% />
+			<img src="https://github.com/user-attachments/assets/2442c58d-4868-43e2-b6b7-98d2fa4d25db" width=100% />
 		</td>
 		<td width="33%" style="text-align: center;" align="center">
 			<img src="https://avatars.githubusercontent.com/u/5224374?s=280&v=4" width=85% />
 		</td>
+		<td width="33%" style="text-align: center;" align="center">
+			<img src="https://github.com/user-attachments/assets/90a013e3-64d6-433a-83bf-9020fb057e0f" width=80% />
+		</td>
 	</tr>
 	<tr style="text-align: center;">
-		<td align="center" width="33%">Amsterdam</td>
 		<td align="center" width="33%">Lausanne</td>
 		<td align="center" width="33%">ICPC</td>
+		<td align="center" width="33%">Scala Staircase</td>
 	</tr>
 </table>
 
