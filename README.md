@@ -16,7 +16,7 @@ Here are some things I'm up to for Winter 2025/26:</p>
 <ul>
 	<li>Studying my final year abroad in Lausanne 🇨🇭</li>
 	<li>Competing in SWERC in Lyon 🇫🇷 </li>
-	<li>Starting my master's project in Scala!</li>
+	<li>Starting my master's project working on Scala!</li>
 </ul>
 
 <table>
