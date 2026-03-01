@@ -12,11 +12,11 @@ Aside from Computer Programming my favourite things to do are:
 - Playing sport 🤽🏑
 
 ### Activity
-Here are some things I'm up to for Winter 2025/26:</p>
+Here are some things I'm up to for Spring 2026:</p>
 <ul>
 	<li>Studying my final year abroad in Lausanne 🇨🇭</li>
-	<li>Competing in SWERC in Lyon 🇫🇷 </li>
-	<li>Starting my master's project working on Scala!</li>
+	<li>Competing in HC^2</li>
+	<li>Working on my master's project on the Scala compiler!</li>
 </ul>
 
 <table>
