@@ -15,26 +15,26 @@ Aside from Computer Programming my favourite things to do are:
 Here are some things I'm up to for Winter 2027:</p>
 <ul>
 	<li>Starting my onboarding in Milan 🇮🇹</li>
-	<li>Finishing off Advent of Code</li>
-	<li></li>
+	<li>Finishing off Advent of Code 🧑‍💻</li>
+	<li>Writing some CP Problems🏅</li>
 </ul>
 
 <table>
 	<tr>
 		<td width="33%" style="text-align: center;">
-			<img src="https://github.com/starswap/starswap/blob/main/dimitrisvetsikas1969-tram-3643269.jpg?raw=true" width=100% />
+			<img src="https://github.com/starswap/starswap/blob/main/dimitrisvetsikas1969-tram-3643269_640.jpg?raw=true" width=100% />
 		</td>
 		<td width="33%" style="text-align: center;" align="center">
-			<img src="https://cdn.pixabay.com/photo/2017/04/12/00/51/tower-2223305_1280.jpg" width=85% />
+			<img src="https://github.com/starswap/starswap/blob/main/AOC.png?raw=true" width=85% />
 		</td>
 		<td width="33%" style="text-align: center;" align="center">
-			<img src="https://github.com/user-attachments/assets/90a013e3-64d6-433a-83bf-9020fb057e0f" width=80% />
+			<img src="https://github.com/starswap/starswap/blob/main/page_organisation.jpg?raw=true" width=80% />
 		</td>
 	</tr>
 	<tr style="text-align: center;">
-		<td align="center" width="33%">Lausanne</td>
-		<td align="center" width="33%">London</td>
-		<td align="center" width="33%">Scala Staircase</td>
+		<td align="center" width="33%">Milan</td>
+		<td align="center" width="33%">Advent of Code</td>
+		<td align="center" width="33%">Competitive Programming</td>
 	</tr>
 </table>
 
