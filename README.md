@@ -12,17 +12,17 @@ Aside from Computer Programming my favourite things to do are:
 - Playing sport 🤽🏑
 
 ### Activity
-Here are some things I'm up to for Summer 2026:</p>
+Here are some things I'm up to for Winter 2027:</p>
 <ul>
-	<li>Finishing my final year abroad in Lausanne 🇨🇭</li>
-	<li>Finishing my master's project on the Scala compiler! 🪜 </li>
-	<li>Summer internship in London! 🇬🇧💂🏼‍♀️</li>
+	<li>Starting my onboarding in Milan 🇮🇹</li>
+	<li>Finishing off Advent of Code</li>
+	<li></li>
 </ul>
 
 <table>
 	<tr>
 		<td width="33%" style="text-align: center;">
-			<img src="https://github.com/user-attachments/assets/2442c58d-4868-43e2-b6b7-98d2fa4d25db" width=100% />
+			<img src="https://github.com/starswap/starswap/blob/main/dimitrisvetsikas1969-tram-3643269.jpg?raw=true" width=100% />
 		</td>
 		<td width="33%" style="text-align: center;" align="center">
 			<img src="https://cdn.pixabay.com/photo/2017/04/12/00/51/tower-2223305_1280.jpg" width=85% />
