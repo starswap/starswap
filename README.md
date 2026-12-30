@@ -14,7 +14,7 @@ Aside from Computer Programming my favourite things to do are:
 ### Activity
 Here are some things I'm up to for Winter 2027:</p>
 <ul>
-	<li>Starting my onboarding in Milan 🇮🇹</li>
+	<li>Starting my onboarding @BendingSpoons in Milan 🇮🇹</li>
 	<li>Finishing off Advent of Code 🧑‍💻</li>
 	<li>Writing some CP Problems🏅</li>
 </ul>
